@@ -6,7 +6,7 @@
 
 ## Discord 社群邀请
 
-每个语言版本的文章底部都要加入本地化邀请模块。葡萄牙语（pt）和西班牙语（es）使用 `https://discord.gg/FhSaQfq6rJ`；繁体中文（zh-TW）、英语（en）、印尼语（id）、越南语（vi）、泰语（th）、日语（ja）和韩语（ko）使用 `https://discord.gg/Agkk96vcfA`。邀请文案、链接标签和 CTA 必须翻译成目标语言，Markdown 与 DOCX 使用相同内容和链接。
+每个语言版本的文章底部都要加入本地化邀请模块。葡萄牙语（pt）和西班牙语（es）使用 `https://discord.gg/FhSaQfq6rJ`；繁体中文（zh-TW）、英语（en）、印尼语（id）、越南语（vi）、泰语（th）、日语（ja）和韩语（ko）使用 `https://discord.gg/ugphone-official`。邀请文案、链接标签和 CTA 必须翻译成目标语言，Markdown 与 DOCX 使用相同内容和链接。
 
 默认文案含义：欢迎读者加入 Discord，获取更多福利、游戏攻略和最新资讯；社群内会更新实用内容和专属福利。不得虚构社群规模、福利数量、官方身份或保证。
 
