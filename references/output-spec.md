@@ -4,6 +4,10 @@
 
 以上为生成前确认中展示的默认值。用户指定其他语言或文件格式时，以已确认要求为准；所有实际输出版本仍须完整本地化。
 
+## UgPhone 云手机试用模块
+
+每个语言版本在正文及自然 CTA 结束后、Discord 邀请之前，加入对应语言的两句试用文案。意思为“📱手机休息，游戏不停！试试 UgPhone 云手机，让游戏在云端 24 小时运行。”和“🎁领取 UgPhone 云手机 4 小时免费试用”。产品名称 UgPhone 保持原样。第二句使用可点击链接 `https://www.ugphone.com/toc-page/promotion/#/r?partner_id=74b4520f-8eed-4581-b3aa-2ca5032179eb&invitation_codes=RUwum`。Markdown 与 DOCX 的译文、链接和位置一致。此模块不计入约 500 字正文长度。用户提供了这项试用活动文案；不得自行添加资格、期限或其他福利承诺。
+
 ## Discord 社群邀请
 
 每个语言版本的文章底部都要加入本地化邀请模块。葡萄牙语（pt）和西班牙语（es）使用 `https://discord.gg/FhSaQfq6rJ`；英语（en）使用 `https://discord.gg/BABNkz9RuE`；繁体中文（zh-TW）、印尼语（id）、越南语（vi）、泰语（th）、日语（ja）和韩语（ko）使用 `https://discord.gg/ugphone-official`。邀请文案、链接标签和 CTA 必须翻译成目标语言，Markdown 与 DOCX 使用相同内容和链接。
@@ -14,7 +18,7 @@
 
 ## 文件顶部顺序
 
-每个 Markdown 和 DOCX 文件的开头先放内部 `SEO metadata` 信息块，再放 H1。metadata 给编辑和发布人员查看，不属于文章正文；H1 之后才是读者文章内容。固定顺序为：`SEO metadata` → `H1` → 正文及图片内容 → Discord 社群邀请。metadata 字段内容使用目标语言，Source URL 和官方名称可保留原样；metadata 不计入正文长度。
+每个 Markdown 和 DOCX 文件的开头先放内部 `SEO metadata` 信息块，再放 H1。metadata 给编辑和发布人员查看，不属于文章正文；H1 之后才是读者文章内容。固定顺序为：`SEO metadata` → `H1` → 正文及图片内容 → UgPhone 云手机试用模块 → Discord 社群邀请。metadata 字段内容使用目标语言，Source URL 和官方名称可保留原样；metadata 不计入正文长度。
 
 建议 metadata 包含：SEO Title、Slug、Primary Keyword、Long-tail Keywords、Meta Description、Tags、Language、Source、Version/更新时间、Checked 日期（有依据时填写）。Markdown 和 DOCX 必须显示同一份 metadata，不能只在正文末尾列出，也不能让 H1 出现在 metadata 之前。
 
